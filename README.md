@@ -36,6 +36,7 @@ AI Reasoning	Google Gemini (via LangChain)
 Backend Agent	LangChain Toolkit & Tools
 Data Source	data.gov.in Open API
 Environment Management	Python-dotenv
+
 📦 Installation
 1️⃣ Clone the repository
 git clone https://github.com/your-username/data-gov-agent.git
@@ -75,13 +76,3 @@ data-gov-agent/
 ├── requirements.txt          # Dependencies
 ├── .env                      # Environment variables (not committed)
 └── README.md                 # Project documentation
-
-🧪 Example Output
-
-Query: “Top petroleum products in 2023”
-
-month	year	products	quantity_000_metric_tonnes_	updated_date
-April	2023	HSD Others	2298.86	2024-04-29
-April	2023	Others	2587.04	2024-04-29
-June	2023	HSD-VI	7254.32	2024-04-29
-June	2023	LPG	1085.86	2024-04-29
